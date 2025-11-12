@@ -1,0 +1,53 @@
+
+.card-info{
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    background-color: #213547;
+    text-align: center;
+}
+
+/* Responsive grid to show cards side-by-side */
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1.6rem;
+    align-items: start;
+}
+
+@media screen and (max-width: 1119px) {
+    .container{
+        max-width: 90%;
+    }
+    .grid{
+        gap: 1.2rem;
+    }
+}
+
+/* Card base styles */
+.card{
+    background-color: transparent;
+    padding: 0; /* remove any extra padding so images align tightly */
+    display: block;
+}
+
+/* Image inside card */
+.card-img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 0.6rem;
+    display: block;
+}
+
+/* Placeholder style so a missing image is visually noticeable */
+.card{
+    background-color: #162029; /* subtle dark placeholder */
+    border-radius: 0.6rem;
+    overflow: hidden;
+    min-height: 120px;
+}
+
+.card-info{
+    padding: 0rem;
+    background-color:#213547;
+}
