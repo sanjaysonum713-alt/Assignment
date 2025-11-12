@@ -1,0 +1,68 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 40px;
+  font-family: system-ui, sans-serif;
+}
+
+h1 {
+  color: #333;
+  text-align: center;
+  width: 100%;
+}
+
+.users, .todos {
+  margin-top: 20px;
+  text-align: center;
+  width: 100%;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.user-btn {
+  background-color: #f1f1f1;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.user-btn:hover {
+  background-color: #ddd;
+}
+
+.user-btn.active {
+  background-color: #2ecc71;
+  color: white;
+}
+
+.todos ul {
+  margin-top: 10px;
+  text-align: left;
+  display: inline-block;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.loading {
+  color: #3498db;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+

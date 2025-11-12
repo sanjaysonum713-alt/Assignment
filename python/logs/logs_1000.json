@@ -1,0 +1,6002 @@
+[
+    {
+        "timestamp": "2025-10-13 20:00:00",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:01:17",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:01:32",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:00:15",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:06:20",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:02:20",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 20:11:06",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 20:13:25",
+        "level": "DEBUG",
+        "message": "Cache refreshed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:15:04",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:16:30",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 20:06:00",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 20:11:00",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 20:14:48",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 20:19:17",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:18:12",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 20:19:45",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 20:07:44",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 20:23:31",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:14:06",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 20:10:46",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:28:00",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 20:12:15",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 20:04:46",
+        "level": "INFO",
+        "message": "New order placed",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 20:22:37",
+        "level": "CRITICAL",
+        "message": "DB failed to connect",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 20:00:48",
+        "level": "CRITICAL",
+        "message": "Backup completed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:27:55",
+        "level": "INFO",
+        "message": "Backup completed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 20:00:26",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:18:00",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:53:12",
+        "level": "DEBUG",
+        "message": "User session expired unexpectedly",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 20:09:11",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 20:54:00",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:40:18",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:58:40",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 21:03:48",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 20:26:38",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 20:21:35",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 20:18:00",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 21:05:22",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 21:09:02",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:51:21",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 20:42:40",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 20:31:26",
+        "level": "INFO",
+        "message": "New order placed",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 20:05:36",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 20:32:58",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 20:19:48",
+        "level": "CRITICAL",
+        "message": "DB failed to connect",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 20:29:15",
+        "level": "INFO",
+        "message": "Backup completed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:22:14",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 20:47:47",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 20:52:00",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 21:18:24",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 20:54:10",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 20:08:30",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 20:25:08",
+        "level": "CRITICAL",
+        "message": "New order placed",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:06:11",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 21:21:00",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:53:10",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:34:32",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 21:35:00",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 21:02:50",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 21:00:58",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:58:00",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 20:31:31",
+        "level": "DEBUG",
+        "message": "DB failed to connect",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 21:58:50",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 20:17:51",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 21:14:40",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 22:07:50",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:46:12",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 21:33:48",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 21:39:44",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 21:55:00",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:42:00",
+        "level": "DEBUG",
+        "message": "DB failed to connect",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 20:46:09",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 21:38:24",
+        "level": "CRITICAL",
+        "message": "Backup completed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 20:59:37",
+        "level": "CRITICAL",
+        "message": "Backup completed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 20:17:16",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 20:12:30",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 22:04:08",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:55:11",
+        "level": "DEBUG",
+        "message": "User session expired unexpectedly",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 20:33:48",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 21:34:48",
+        "level": "DEBUG",
+        "message": "User session expired unexpectedly",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 21:04:00",
+        "level": "DEBUG",
+        "message": "DB failed to connect",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 21:18:18",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 21:27:28",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:17:59",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 21:47:48",
+        "level": "DEBUG",
+        "message": "Backup completed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 21:33:30",
+        "level": "DEBUG",
+        "message": "DB failed to connect",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 22:37:40",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 22:45:18",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 21:44:08",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 21:49:46",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 21:10:30",
+        "level": "WARNING",
+        "message": "High memory usage detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:39:26",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 20:35:16",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 21:17:30",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 22:06:54",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 20:25:20",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 22:01:36",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 22:28:44",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 21:18:24",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 21:58:48",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 22:41:40",
+        "level": "DEBUG",
+        "message": "Backup completed successfully",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 21:35:57",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 21:02:54",
+        "level": "CRITICAL",
+        "message": "Backup completed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 22:56:49",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 20:43:20",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 21:34:30",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 20:40:38",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 22:42:17",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 22:09:36",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 21:39:55",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 23:16:10",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 22:28:00",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 22:42:24",
+        "level": "INFO",
+        "message": "Server out of memory",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:48:58",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 21:38:48",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 20:01:55",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 23:09:28",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 23:38:24",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 21:22:36",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:07:56",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:28:00",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 21:16:38",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 21:55:54",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 23:37:18",
+        "level": "INFO",
+        "message": "Server out of memory",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 21:08:12",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 22:19:35",
+        "level": "CRITICAL",
+        "message": "Backup completed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 20:04:12",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:06:21",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 21:25:20",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 22:11:09",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 20:21:40",
+        "level": "DEBUG",
+        "message": "Backup completed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 22:06:38",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 23:20:12",
+        "level": "WARNING",
+        "message": "High memory usage detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 22:46:15",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 21:27:06",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 23:51:45",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 00:27:28",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 21:35:54",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:16:06",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 00:17:09",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 00:00:20",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 22:11:36",
+        "level": "DEBUG",
+        "message": "DB failed to connect",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 21:48:52",
+        "level": "INFO",
+        "message": "Backup completed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 00:34:05",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 21:12:00",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 22:12:55",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 23:41:26",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 20:29:24",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 23:37:04",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 00:30:41",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 21:35:00",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 21:00:24",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 23:17:36",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 21:11:24",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 22:26:18",
+        "level": "INFO",
+        "message": "Server out of memory",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 22:19:30",
+        "level": "INFO",
+        "message": "Backup completed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 23:38:24",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 23:42:25",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 21:05:50",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 21:08:54",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:24:00",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 23:02:28",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 00:11:06",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 00:50:41",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:54:40",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 00:59:45",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 01:07:06",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 22:33:05",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:08:24",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 01:04:12",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 21:02:20",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 21:08:24",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 00:38:04",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 23:13:11",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 22:04:42",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 23:41:40",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 22:00:16",
+        "level": "DEBUG",
+        "message": "Cache refreshed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 01:06:48",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 23:45:28",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 01:37:07",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 23:54:00",
+        "level": "CRITICAL",
+        "message": "DB failed to connect",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 00:37:32",
+        "level": "DEBUG",
+        "message": "Backup completed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 01:30:38",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 20:03:03",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 00:14:32",
+        "level": "WARNING",
+        "message": "High memory usage detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 23:54:20",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 21:45:24",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 01:33:29",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 21:21:28",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 23:18:27",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 21:44:30",
+        "level": "DEBUG",
+        "message": "DB failed to connect",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 23:39:39",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 00:51:12",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 20:25:44",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 00:08:58",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 20:09:45",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 00:54:00",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 00:39:05",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 21:09:18",
+        "level": "WARNING",
+        "message": "High memory usage detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 20:06:38",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 21:13:20",
+        "level": "INFO",
+        "message": "Backup completed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 21:17:03",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 20:03:22",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 20:27:04",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 01:09:24",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 00:53:50",
+        "level": "CRITICAL",
+        "message": "Backup completed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 22:37:56",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 01:17:24",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 01:22:24",
+        "level": "WARNING",
+        "message": "High memory usage detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 21:09:40",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 00:57:30",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 21:24:24",
+        "level": "INFO",
+        "message": "Server out of memory",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 22:07:12",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 23:50:45",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 02:25:12",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 01:22:30",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 22:20:24",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:47:01",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 00:17:58",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 23:09:48",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 23:29:00",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 20:47:53",
+        "level": "CRITICAL",
+        "message": "New order placed",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 21:06:36",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:11:09",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 22:29:20",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 21:30:00",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 02:20:26",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 21:53:30",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:57:00",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 21:31:36",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 01:56:30",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 03:30:27",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 23:52:00",
+        "level": "DEBUG",
+        "message": "Cache refreshed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 03:46:00",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 02:53:24",
+        "level": "CRITICAL",
+        "message": "Backup completed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 02:08:10",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 02:37:16",
+        "level": "WARNING",
+        "message": "High memory usage detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 21:19:00",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 22:38:40",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 02:54:16",
+        "level": "ERROR",
+        "message": "User login successful",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 21:52:00",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 02:57:44",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 03:35:46",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 01:44:15",
+        "level": "CRITICAL",
+        "message": "Backup completed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 22:06:04",
+        "level": "CRITICAL",
+        "message": "DB failed to connect",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:20:25",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 03:43:18",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 03:45:11",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:57:52",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 03:36:30",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 01:00:00",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:33:28",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 20:29:24",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 04:21:47",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 02:33:42",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 03:17:45",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 23:24:48",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:55:41",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 21:38:54",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 23:14:15",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 00:28:40",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 21:22:39",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 00:48:12",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 01:06:50",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 23:26:48",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 01:09:10",
+        "level": "CRITICAL",
+        "message": "Backup completed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 02:43:26",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 02:13:48",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 04:51:32",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 23:39:41",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 00:25:30",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 22:42:36",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 00:22:56",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:31:51",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 20:18:16",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 00:12:05",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 23:45:24",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 05:04:46",
+        "level": "INFO",
+        "message": "New order placed",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 23:05:20",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 22:47:24",
+        "level": "ERROR",
+        "message": "User login successful",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 01:54:40",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 02:00:37",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 22:53:54",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 05:11:51",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 21:20:28",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 21:54:00",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 05:12:56",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 23:06:33",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 21:07:12",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 01:56:26",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 01:19:00",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 02:42:33",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 21:08:08",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 00:28:35",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 22:31:54",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 22:37:20",
+        "level": "DEBUG",
+        "message": "User session expired unexpectedly",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 03:09:12",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 00:02:33",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 05:56:00",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 21:39:40",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 01:25:00",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 01:01:00",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 01:57:22",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 23:37:09",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 20:45:36",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 02:26:20",
+        "level": "ERROR",
+        "message": "User login successful",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 03:03:18",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 22:07:55",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 04:02:32",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 22:49:57",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 21:43:20",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 00:19:10",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 04:50:24",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 06:15:34",
+        "level": "CRITICAL",
+        "message": "New order placed",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 05:56:36",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 04:29:15",
+        "level": "CRITICAL",
+        "message": "New order placed",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 22:59:04",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 03:34:22",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 02:53:24",
+        "level": "CRITICAL",
+        "message": "Backup completed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 04:14:27",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 01:20:00",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 00:59:36",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:48:18",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 02:22:13",
+        "level": "DEBUG",
+        "message": "Cache refreshed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 21:15:36",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 06:28:20",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 04:14:26",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 06:48:33",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 02:39:04",
+        "level": "DEBUG",
+        "message": "Cache refreshed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 23:39:20",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 01:19:00",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 02:20:39",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 22:40:28",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 01:27:27",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 04:43:16",
+        "level": "WARNING",
+        "message": "High memory usage detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 22:19:35",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 02:32:00",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 21:35:29",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 00:30:24",
+        "level": "DEBUG",
+        "message": "DB failed to connect",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 02:52:27",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 06:00:40",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 05:56:45",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 04:04:30",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 21:48:37",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 01:26:48",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 21:43:30",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 02:14:50",
+        "level": "ERROR",
+        "message": "User login successful",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 00:26:02",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 04:42:00",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 22:54:30",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 01:38:20",
+        "level": "INFO",
+        "message": "Server out of memory",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 02:26:06",
+        "level": "ERROR",
+        "message": "User login successful",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 04:42:08",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 02:16:32",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 03:10:42",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 01:13:35",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 06:46:44",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 04:55:30",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 01:52:02",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:11:58",
+        "level": "INFO",
+        "message": "New order placed",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 03:00:00",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 02:55:09",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 00:43:34",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 22:37:18",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 01:21:32",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 23:26:50",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 21:43:42",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 00:04:40",
+        "level": "ERROR",
+        "message": "User login successful",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 00:23:44",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 03:47:24",
+        "level": "ERROR",
+        "message": "User login successful",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 03:30:10",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 04:14:40",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 05:49:00",
+        "level": "INFO",
+        "message": "New order placed",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 08:01:08",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 07:13:12",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 22:30:00",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 01:50:56",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 04:41:31",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 06:17:24",
+        "level": "ERROR",
+        "message": "User login successful",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 06:25:21",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 21:03:20",
+        "level": "CRITICAL",
+        "message": "DB failed to connect",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 05:18:48",
+        "level": "INFO",
+        "message": "New order placed",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 00:46:30",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 00:47:15",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 05:48:48",
+        "level": "DEBUG",
+        "message": "Backup completed successfully",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 23:25:20",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 23:58:02",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 02:52:48",
+        "level": "INFO",
+        "message": "New order placed",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 22:54:36",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 07:27:14",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 02:23:30",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 00:14:09",
+        "level": "CRITICAL",
+        "message": "New order placed",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 01:33:12",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 08:20:09",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 02:40:34",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 04:59:50",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 02:49:12",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 00:04:49",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:19:54",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 21:13:09",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 00:46:40",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 05:08:02",
+        "level": "DEBUG",
+        "message": "DB failed to connect",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 07:43:30",
+        "level": "DEBUG",
+        "message": "DB failed to connect",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 04:30:28",
+        "level": "CRITICAL",
+        "message": "New order placed",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 21:07:20",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 23:09:00",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 07:36:58",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 08:39:44",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 00:04:48",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 03:43:32",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 03:03:40",
+        "level": "DEBUG",
+        "message": "Cache refreshed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 06:43:54",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 06:24:52",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 22:10:47",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 02:33:18",
+        "level": "DEBUG",
+        "message": "User session expired unexpectedly",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 07:04:00",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 03:23:44",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 06:04:39",
+        "level": "CRITICAL",
+        "message": "New order placed",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 04:42:30",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 02:45:02",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 21:31:00",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 09:33:56",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 21:10:20",
+        "level": "DEBUG",
+        "message": "Cache refreshed successfully",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 20:42:18",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 01:10:56",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 01:04:35",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 22:36:12",
+        "level": "INFO",
+        "message": "Backup completed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 21:39:38",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 22:15:32",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 04:34:48",
+        "level": "ERROR",
+        "message": "User login successful",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 21:26:00",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 02:27:54",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 09:19:12",
+        "level": "DEBUG",
+        "message": "Backup completed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 01:46:24",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 02:59:32",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 00:06:30",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 04:50:28",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 09:50:18",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 01:57:42",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 01:36:34",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 06:01:20",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 09:21:09",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 08:09:18",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 21:13:50",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 04:45:24",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 23:35:05",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 02:33:58",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 10:31:39",
+        "level": "CRITICAL",
+        "message": "Backup completed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 00:06:24",
+        "level": "CRITICAL",
+        "message": "Backup completed successfully",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 21:52:15",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 22:37:30",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 21:37:43",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 03:24:28",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 10:20:42",
+        "level": "CRITICAL",
+        "message": "New order placed",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 23:01:36",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 07:37:40",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 02:04:48",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 23:25:39",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 21:16:20",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 09:46:12",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 00:20:40",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 04:04:03",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 11:00:54",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 07:42:13",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 07:51:28",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 03:14:00",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 08:33:22",
+        "level": "INFO",
+        "message": "Backup completed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 01:19:07",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 03:01:12",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 03:56:49",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 06:34:30",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 06:43:42",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 02:09:44",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 07:41:37",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 21:34:48",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 23:10:00",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 04:51:32",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 03:09:18",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 04:29:52",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 03:35:03",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 07:52:00",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 21:04:08",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 11:39:54",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 23:21:15",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 10:55:24",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 04:37:20",
+        "level": "DEBUG",
+        "message": "User session expired unexpectedly",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 03:49:48",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 20:16:14",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 07:31:20",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 04:00:51",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 05:56:10",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 03:05:32",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 04:03:48",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 09:58:06",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 11:55:04",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 04:06:45",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 10:52:48",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 01:39:37",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 00:00:42",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 21:06:32",
+        "level": "CRITICAL",
+        "message": "New order placed",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 21:15:00",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 09:21:36",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 11:37:04",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 11:55:42",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 07:45:36",
+        "level": "CRITICAL",
+        "message": "Backup completed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 07:13:20",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 22:48:40",
+        "level": "DEBUG",
+        "message": "User session expired unexpectedly",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 07:32:54",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 23:48:36",
+        "level": "INFO",
+        "message": "Server out of memory",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 01:39:20",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 04:13:00",
+        "level": "DEBUG",
+        "message": "Backup completed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 06:55:47",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 22:59:12",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 04:41:33",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 20:42:50",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 00:00:20",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 09:19:48",
+        "level": "ERROR",
+        "message": "User login successful",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 09:55:49",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 22:52:40",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 07:23:21",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 03:30:40",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 21:26:50",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 00:55:48",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 12:59:51",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 04:26:32",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 08:23:45",
+        "level": "WARNING",
+        "message": "High memory usage detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 11:29:16",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 22:20:32",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 01:52:00",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 01:35:02",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 20:53:00",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 06:10:39",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:17:44",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 10:03:55",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 09:38:48",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 05:12:50",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 00:28:00",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 03:09:36",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 23:17:16",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:35:56",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 23:00:00",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 23:45:25",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 06:59:26",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 09:34:30",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 02:29:52",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 05:05:00",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 20:27:18",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 13:37:32",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 09:51:08",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 23:48:45",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 12:48:20",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 04:52:38",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 14:14:48",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 03:31:37",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 13:41:50",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 22:37:15",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 06:11:36",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 22:56:23",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 00:11:06",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 05:19:00",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 14:12:00",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 00:31:09",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 13:10:20",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 22:48:54",
+        "level": "DEBUG",
+        "message": "User session expired unexpectedly",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 08:50:48",
+        "level": "WARNING",
+        "message": "High memory usage detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 00:33:05",
+        "level": "CRITICAL",
+        "message": "DB failed to connect",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 01:11:18",
+        "level": "DEBUG",
+        "message": "Cache refreshed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 22:40:39",
+        "level": "DEBUG",
+        "message": "Backup completed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 21:15:44",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 09:07:07",
+        "level": "CRITICAL",
+        "message": "New order placed",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 22:51:00",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 05:40:31",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 22:13:28",
+        "level": "DEBUG",
+        "message": "User session expired unexpectedly",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 22:32:48",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 12:34:56",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 20:09:35",
+        "level": "DEBUG",
+        "message": "DB failed to connect",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 03:50:24",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 14:06:41",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 02:44:36",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 07:54:06",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 03:15:00",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 12:08:20",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 00:02:30",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 11:52:14",
+        "level": "DEBUG",
+        "message": "Backup completed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 22:16:16",
+        "level": "ERROR",
+        "message": "User login successful",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 05:35:15",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 09:59:56",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 22:26:45",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 20:19:36",
+        "level": "INFO",
+        "message": "Backup completed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 04:20:39",
+        "level": "INFO",
+        "message": "Backup completed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 20:39:20",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:19:42",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 03:04:16",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 08:41:01",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 20:39:36",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 13:51:00",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:59:36",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 00:38:36",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 21:39:40",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 11:18:28",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 10:40:00",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 08:51:17",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 11:53:10",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 04:52:39",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:50:20",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 02:23:10",
+        "level": "INFO",
+        "message": "Backup completed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 10:58:54",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:40:28",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 04:26:40",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 10:12:36",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:40:40",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 04:18:59",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 20:30:36",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 23:03:54",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 22:23:16",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 20:30:45",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 15:30:24",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 15:32:18",
+        "level": "INFO",
+        "message": "Backup completed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 03:22:54",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 10:05:58",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 05:59:20",
+        "level": "DEBUG",
+        "message": "DB failed to connect",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 02:43:39",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 14:18:52",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 00:40:21",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 11:36:00",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 14:55:25",
+        "level": "ERROR",
+        "message": "User login successful",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 01:54:44",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 08:11:30",
+        "level": "INFO",
+        "message": "Backup completed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 06:59:24",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 10:40:36",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 14:01:30",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 08:05:39",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 21:13:44",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 17:06:00",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 14:08:22",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 22:17:35",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 13:50:36",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 09:48:06",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 09:28:08",
+        "level": "INFO",
+        "message": "Server out of memory",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:21:18",
+        "level": "INFO",
+        "message": "Server out of memory",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 00:37:20",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 09:53:18",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 02:03:48",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 00:38:38",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 10:29:24",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 23:02:45",
+        "level": "DEBUG",
+        "message": "User session expired unexpectedly",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 15:33:34",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 23:03:19",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 09:51:36",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 12:45:57",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 21:37:30",
+        "level": "DEBUG",
+        "message": "User session expired unexpectedly",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 12:27:21",
+        "level": "DEBUG",
+        "message": "Backup completed successfully",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 04:41:36",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 20:54:25",
+        "level": "DEBUG",
+        "message": "Backup completed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 15:37:12",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 06:22:15",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 05:39:28",
+        "level": "ERROR",
+        "message": "User login successful",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 16:48:18",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 04:24:28",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 08:04:54",
+        "level": "DEBUG",
+        "message": "User session expired unexpectedly",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 01:41:00",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 02:47:37",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 14:01:16",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 00:58:21",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 00:47:44",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 07:16:05",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 22:57:36",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 16:45:04",
+        "level": "CRITICAL",
+        "message": "New order placed",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 22:58:08",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 09:56:15",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 15:10:10",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 03:27:20",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 20:44:48",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 05:43:16",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 17:09:22",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 06:07:30",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 00:19:08",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 08:24:42",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 14:04:48",
+        "level": "CRITICAL",
+        "message": "Backup completed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 23:46:20",
+        "level": "DEBUG",
+        "message": "DB failed to connect",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 00:43:20",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 18:07:57",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 17:01:42",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 08:31:18",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 23:48:00",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 12:33:15",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 08:00:18",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 13:33:24",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:11:28",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 05:45:39",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 02:08:00",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 00:47:55",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 14:04:08",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 17:33:36",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 06:59:18",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 04:29:40",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 09:43:36",
+        "level": "INFO",
+        "message": "Backup completed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 02:58:12",
+        "level": "INFO",
+        "message": "New order placed",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 01:37:22",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 12:06:57",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 06:41:40",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 14:41:36",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 05:09:54",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 10:38:45",
+        "level": "CRITICAL",
+        "message": "DB failed to connect",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 17:30:40",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 03:38:15",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 00:30:38",
+        "level": "DEBUG",
+        "message": "Cache refreshed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 01:29:56",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 23:44:12",
+        "level": "DEBUG",
+        "message": "User session expired unexpectedly",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 03:40:51",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 01:43:10",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:23:42",
+        "level": "INFO",
+        "message": "Backup completed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 16:34:08",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 03:43:27",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 09:41:06",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 04:56:15",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 00:10:36",
+        "level": "DEBUG",
+        "message": "DB failed to connect",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 06:45:18",
+        "level": "WARNING",
+        "message": "High memory usage detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 07:10:08",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 22:47:46",
+        "level": "INFO",
+        "message": "New order placed",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 05:36:00",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 02:00:30",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 21:24:14",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 09:03:15",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 20:08:00",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 18:09:10",
+        "level": "INFO",
+        "message": "Server out of memory",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 22:49:24",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 13:22:02",
+        "level": "DEBUG",
+        "message": "Cache refreshed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 04:41:44",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 07:32:33",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 23:02:30",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 11:50:18",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 22:26:24",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 00:04:20",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 03:08:10",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 22:39:15",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 04:47:28",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 06:26:27",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 08:05:42",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 05:38:53",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 01:08:20",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 21:26:27",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 05:28:52",
+        "level": "CRITICAL",
+        "message": "DB failed to connect",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 18:42:10",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 19:58:24",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 14:49:55",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 10:55:12",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 20:49:48",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 07:38:08",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 15:58:24",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 11:50:00",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 05:10:44",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 01:13:20",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 21:06:00",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 14:51:00",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 04:48:30",
+        "level": "CRITICAL",
+        "message": "Backup completed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 16:09:36",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 06:43:27",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 08:25:22",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 22:57:06",
+        "level": "INFO",
+        "message": "Server out of memory",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 18:10:00",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 15:14:11",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 19:17:00",
+        "level": "CRITICAL",
+        "message": "New order placed",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 20:09:42",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 16:22:24",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 19:35:15",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 07:16:38",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 05:35:15",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 10:56:00",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 12:39:42",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 19:31:40",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 19:20:39",
+        "level": "CRITICAL",
+        "message": "Slow response time detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 16:48:04",
+        "level": "CRITICAL",
+        "message": "DB failed to connect",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 04:48:13",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 15:46:48",
+        "level": "CRITICAL",
+        "message": "New order placed",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 16:14:10",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 21:39:04",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 18:13:51",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 15:01:04",
+        "level": "INFO",
+        "message": "Backup completed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 18:04:18",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 07:03:00",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 22:02:00",
+        "level": "CRITICAL",
+        "message": "New order placed",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 08:48:58",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 06:13:21",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 01:13:36",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 23:29:20",
+        "level": "INFO",
+        "message": "New order placed",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 14:20:24",
+        "level": "DEBUG",
+        "message": "DB failed to connect",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 17:38:33",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 07:49:12",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 08:29:33",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 20:13:10",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 21:45:28",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 02:09:36",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 18:28:06",
+        "level": "CRITICAL",
+        "message": "New order placed",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 10:06:56",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 00:38:15",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 20:26:32",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 17:01:55",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 23:06:12",
+        "level": "CRITICAL",
+        "message": "Backup completed successfully",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 22:13:10",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 20:53:20",
+        "level": "CRITICAL",
+        "message": "New order placed",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 16:14:51",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 23:47:14",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 05:22:06",
+        "level": "WARNING",
+        "message": "High memory usage detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 10:44:24",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 06:03:45",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 02:43:00",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 21:19:51",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 08:20:40",
+        "level": "INFO",
+        "message": "New order placed",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 04:32:22",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 10:24:00",
+        "level": "INFO",
+        "message": "New order placed",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 12:13:12",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 13:22:04",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 20:54:12",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-13 20:40:42",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 08:54:15",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 22:43:12",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 10:31:28",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 11:27:04",
+        "level": "DEBUG",
+        "message": "User session expired unexpectedly",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 09:11:42",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 11:29:20",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 16:58:52",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-13 20:13:42",
+        "level": "DEBUG",
+        "message": "User session expired unexpectedly",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 01:29:12",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 07:26:40",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 22:58:45",
+        "level": "DEBUG",
+        "message": "Backup completed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 21:14:20",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 22:31:37",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 20:41:24",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 21:33:39",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 09:08:30",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 12:23:21",
+        "level": "DEBUG",
+        "message": "Cache refreshed successfully",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 00:09:36",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 03:52:02",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 05:29:54",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 22:05:15",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 03:25:52",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 15:45:45",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 16:01:08",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 23:01:47",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 13:44:00",
+        "level": "INFO",
+        "message": "Server out of memory",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 16:05:26",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 23:30:30",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 10:45:09",
+        "level": "INFO",
+        "message": "New order placed",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 22:57:40",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 23:27:45",
+        "level": "WARNING",
+        "message": "High memory usage detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-15 00:12:00",
+        "level": "WARNING",
+        "message": "Payment gateway timeout",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 21:24:42",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 22:37:04",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 00:28:51",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 21:44:10",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 03:48:03",
+        "level": "ERROR",
+        "message": "User login successful",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 05:13:48",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 21:06:58",
+        "level": "CRITICAL",
+        "message": "DB failed to connect",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 00:58:54",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 07:09:45",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 18:21:04",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-15 00:19:43",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 03:51:54",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 17:28:30",
+        "level": "INFO",
+        "message": "Server out of memory",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 02:41:20",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 00:32:39",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 02:13:32",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 03:25:53",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 08:14:24",
+        "level": "DEBUG",
+        "message": "DB failed to connect",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 18:49:35",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 01:17:32",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 06:06:54",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 12:09:16",
+        "level": "WARNING",
+        "message": "High memory usage detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 00:49:40",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 08:48:30",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 04:28:05",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 23:22:16",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 05:27:27",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 05:28:06",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 01:20:50",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 03:32:36",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 22:47:50",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 23:48:12",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 21:57:12",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 16:46:40",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 11:25:03",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-15 01:09:18",
+        "level": "DEBUG",
+        "message": "User login successful",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 01:23:46",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 09:15:36",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 02:23:30",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 15:56:06",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 13:29:37",
+        "level": "WARNING",
+        "message": "High memory usage detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 16:58:00",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 19:42:24",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 20:14:50",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 08:37:21",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 16:33:56",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 20:33:27",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 22:34:18",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 22:29:10",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-15 01:37:04",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 06:57:48",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 22:11:30",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 17:58:32",
+        "level": "DEBUG",
+        "message": "User session expired unexpectedly",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 07:15:00",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 14:46:15",
+        "level": "ERROR",
+        "message": "User login successful",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 17:02:48",
+        "level": "CRITICAL",
+        "message": "Server out of memory",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 20:19:51",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 19:51:20",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-13 20:45:15",
+        "level": "ERROR",
+        "message": "Payment gateway timeout",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-15 00:41:24",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 05:49:33",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 19:12:16",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 05:20:33",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 00:48:10",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 00:33:18",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 15:00:00",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 08:40:50",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 02:20:50",
+        "level": "WARNING",
+        "message": "High memory usage detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 01:20:15",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 01:05:20",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 04:09:04",
+        "level": "CRITICAL",
+        "message": "New order placed",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 23:01:48",
+        "level": "INFO",
+        "message": "User session expired unexpectedly",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 14:38:07",
+        "level": "DEBUG",
+        "message": "Cache refreshed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-13 20:30:40",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 17:29:24",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-15 01:27:10",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 22:09:06",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 04:59:00",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 11:55:50",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-15 02:52:00",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 20:58:39",
+        "level": "ERROR",
+        "message": "User session expired unexpectedly",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 08:37:52",
+        "level": "ERROR",
+        "message": "User login successful",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 00:54:11",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 04:31:30",
+        "level": "DEBUG",
+        "message": "Backup completed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 01:41:22",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 08:56:40",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-15 01:48:15",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 05:51:32",
+        "level": "DEBUG",
+        "message": "DB failed to connect",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 07:41:15",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 01:27:36",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 03:32:53",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 20:29:32",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 06:41:39",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 15:19:20",
+        "level": "INFO",
+        "message": "Backup completed successfully",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-15 00:29:29",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 21:38:36",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-15 01:20:16",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 13:18:24",
+        "level": "WARNING",
+        "message": "DB failed to connect",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-14 19:37:30",
+        "level": "WARNING",
+        "message": "New order placed",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 19:54:46",
+        "level": "INFO",
+        "message": "Payment gateway timeout",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 09:24:57",
+        "level": "DEBUG",
+        "message": "Backup completed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 07:51:00",
+        "level": "WARNING",
+        "message": "User login successful",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 23:56:34",
+        "level": "DEBUG",
+        "message": "Backup completed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 11:02:30",
+        "level": "CRITICAL",
+        "message": "Payment gateway timeout",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 02:52:06",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 20:03:52",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 14:15:57",
+        "level": "INFO",
+        "message": "Cache refreshed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 04:12:54",
+        "level": "ERROR",
+        "message": "User login successful",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 09:47:40",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 23:05:12",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 21:15:15",
+        "level": "ERROR",
+        "message": "Server out of memory",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-13 22:55:38",
+        "level": "DEBUG",
+        "message": "Slow response time detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-15 00:46:12",
+        "level": "DEBUG",
+        "message": "New order placed",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-15 03:12:00",
+        "level": "CRITICAL",
+        "message": "Cache refreshed successfully",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-14 12:33:02",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 04:33:04",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 00:32:51",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 22:46:40",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 15:01:55",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-15 00:58:48",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 20:16:07",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-13 21:04:32",
+        "level": "ERROR",
+        "message": "New order placed",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 20:13:30",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 21:35:50",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 19:11:46",
+        "level": "WARNING",
+        "message": "High memory usage detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 23:00:00",
+        "level": "WARNING",
+        "message": "Server out of memory",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 07:37:19",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 11:41:32",
+        "level": "INFO",
+        "message": "DB failed to connect",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-15 02:03:45",
+        "level": "ERROR",
+        "message": "Slow response time detected",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 16:03:44",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-15 03:45:09",
+        "level": "DEBUG",
+        "message": "Backup completed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 05:14:12",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 18:01:39",
+        "level": "INFO",
+        "message": "High memory usage detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 00:21:20",
+        "level": "WARNING",
+        "message": "Backup completed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 18:37:03",
+        "level": "INFO",
+        "message": "User login successful",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-15 00:05:46",
+        "level": "CRITICAL",
+        "message": "User session expired unexpectedly",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 22:29:11",
+        "level": "CRITICAL",
+        "message": "High memory usage detected",
+        "service": "APIGateway"
+    },
+    {
+        "timestamp": "2025-10-14 09:40:00",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-14 19:15:25",
+        "level": "WARNING",
+        "message": "Slow response time detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 23:39:46",
+        "level": "WARNING",
+        "message": "User session expired unexpectedly",
+        "service": "CacheService"
+    },
+    {
+        "timestamp": "2025-10-14 10:48:18",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-13 23:01:08",
+        "level": "DEBUG",
+        "message": "High memory usage detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 06:59:20",
+        "level": "INFO",
+        "message": "Slow response time detected",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-13 21:39:00",
+        "level": "INFO",
+        "message": "New order placed",
+        "service": "UserService"
+    },
+    {
+        "timestamp": "2025-10-14 01:30:20",
+        "level": "DEBUG",
+        "message": "Server out of memory",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 21:39:12",
+        "level": "ERROR",
+        "message": "DB failed to connect",
+        "service": "AnalyticsService"
+    },
+    {
+        "timestamp": "2025-10-15 03:59:48",
+        "level": "ERROR",
+        "message": "Cache refreshed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 02:37:36",
+        "level": "ERROR",
+        "message": "High memory usage detected",
+        "service": "CoreService"
+    },
+    {
+        "timestamp": "2025-10-14 10:22:20",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "OrderService"
+    },
+    {
+        "timestamp": "2025-10-13 23:19:12",
+        "level": "WARNING",
+        "message": "Cache refreshed successfully",
+        "service": "BackupService"
+    },
+    {
+        "timestamp": "2025-10-14 07:04:40",
+        "level": "ERROR",
+        "message": "Backup completed successfully",
+        "service": "AuthService"
+    },
+    {
+        "timestamp": "2025-10-14 14:51:04",
+        "level": "DEBUG",
+        "message": "Payment gateway timeout",
+        "service": "PaymentService"
+    },
+    {
+        "timestamp": "2025-10-15 02:48:09",
+        "level": "CRITICAL",
+        "message": "User login successful",
+        "service": "AnalyticsService"
+    }
+]
