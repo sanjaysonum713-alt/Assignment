@@ -8,7 +8,7 @@ export default function App() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
-  // Fetch users when the app loads
+ 
   useEffect(() => {
     const fetchUsers = async () => {
       setLoading(true);
@@ -27,7 +27,6 @@ export default function App() {
     fetchUsers();
   }, []);
 
-  // Fetch todos when a user is selected
   useEffect(() => {
     if (!selectedUser) return;
     const fetchTodos = async () => {
@@ -51,15 +50,14 @@ export default function App() {
 
   return (
     <div className="container">
-      <h1>👥 Users and To-Dos</h1>
+      <h1>Users and To-Dos</h1>
 
-      {/* Loading State */}
-      {loading && <p className="loading">⏳ Loading...</p>}
+      
+      {loading && <p className="loading">Loading...</p>}
 
-      {/* Error State */}
-      {error && <p className="error">❌ {error}</p>}
+      {error && <p className="error">{error}</p>}
 
-      {/* Users List */}
+      
       {!loading && !error && (
         <div className="users">
           <h2>Users</h2>
@@ -80,7 +78,7 @@ export default function App() {
         </div>
       )}
 
-      {/* To-dos List */}
+      
       {!loading && !error && selectedUser && (
         <div className="todos">
           <h2>To-Dos for {users.find((u) => u.id === selectedUser)?.name}</h2>
